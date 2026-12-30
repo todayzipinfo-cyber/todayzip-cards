@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>블로그 원고 · 2026-12-30</title>
+<style>
+:root{--bg:#f6f6f4;--card:#fff;--ink:#1d1d1f;--sub:#6b6b6b;--line:#e5e5e5;--acc:#03c75a}
+@media (prefers-color-scheme:dark){:root{--bg:#111;--card:#1b1b1b;--ink:#eee;--sub:#aaa;--line:#333}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Malgun Gothic",sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 80px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.step h2{font-size:15px;margin:0 0 10px;color:var(--sub)}
+button{background:var(--acc);color:#fff;border:0;border-radius:8px;padding:9px 16px;font:inherit;font-weight:700;cursor:pointer}
+button.done{background:#555}
+.title{font-size:22px;font-weight:700;margin:8px 0}
+.meta{font-size:13px;color:var(--sub)}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-top:10px}
+.photos figure{margin:0;font-size:12px;color:var(--sub);text-align:center}
+.photos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+#body{line-height:1.8;font-size:16px}
+#body h3{font-size:19px;margin:28px 0 8px;border-left:4px solid var(--acc);padding-left:10px}
+#body .ph{color:#d33;font-weight:700}
+#body .disc{font-size:13px;color:var(--sub)}
+#body table{border-collapse:collapse;width:100%;font-size:14px}
+#body th,#body td{border:1px solid var(--line);padding:6px 8px;text-align:left}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chip{background:var(--bg);color:var(--ink);border:1px solid var(--line);font-weight:400;padding:6px 12px;border-radius:999px}
+.chip.done{background:var(--acc);color:#fff}
+</style></head><body><div class="wrap">
+<p class="meta">📝 2026-12-30 · 핵심 키워드 <b>양모 건조기볼</b> · 보조 건조기볼, 양모볼, 건조기 정전기 · 구성 qa · 본문 약 2,118자</p>
+
+<div class="step"><h2>1. 제목 복사</h2><div class="title" id="title">양모 건조기볼 효과 있을까, 건조 시간·개수·사용법 Q&amp;A</div>
+<button onclick="copyText('title',this)">제목 복사</button></div>
+
+<div class="step"><h2>2. 본문 복사 → 네이버 에디터에 붙여넣기</h2>
+<p class="meta">빨간 <b>[사진 N]</b> 자리에 아래 3번의 사진을 올리고, 그 표시 줄은 지워주세요.</p>
+<button onclick="copyHtml('body',this)">본문 복사</button></div>
+<div class="step"><h2>2-2. 직접 할 것 (빨간 자리)</h2><p class="meta">찍은 사진은 그 자리에 올리고, ✍️ 자리는 우리 집 이야기 한두 줄로 바꿔 주세요. 표시 줄은 지우고, 못 한 것은 줄만 지워도 돼요.</p><ul><li>📷 공보다 먼저 챙길 것은 뭔가요?: <b>우리 집 건조기 먼지 필터를 꺼내 놓은 모습 (건조기가 없다면 빨래 바구니)</b></li><li>✍️ 그럼 어떤 집에 맞나요?: <b>우리 집에서 건조기를 돌릴 때 제일 아쉬운 점은 무엇인가요? (시간/구김/정전기/먼지)</b></li><li>🔗 이전 글 링크: <b>미니건조기 추천 기준, 용량·히터식 vs 히트펌프·설치 자리 따져 고르는 법</b> (주소를 blog/published.json 에 적어 두면 다음부터 자동)</li><li>🔗 이전 글 링크: <b>정전기 방지 스프레이 무향, 섬유유연제·드라이시트와 차이와 쓰는 법</b> (주소를 blog/published.json 에 적어 두면 다음부터 자동)</li></ul></div>
+
+<div class="step"><h2>3. 사진 (4장, 이 폴더에 있어요)</h2>
+<p class="meta">blog\2026-12-30\draft</p><div class="photos"><figure><img src="01_thumbnail.jpg" alt=""><figcaption>사진 1</figcaption></figure><figure><img src="02_sec1.jpg" alt=""><figcaption>사진 2</figcaption></figure><figure><img src="03_sec3.jpg" alt=""><figcaption>사진 3</figcaption></figure><figure><img src="04_sec4.jpg" alt=""><figcaption>사진 4</figcaption></figure></div></div>
+
+<div class="step"><h2>4. 태그 넣기</h2>
+<p class="meta">한 번에: <b>태그 전체 복사</b> 후 태그 칸에 붙여넣기 (쉼표로 나뉘어요). 잘 안 나뉘면 아래 태그를 하나씩 눌러 복사 → 붙여넣기 → Enter.</p>
+<div class="tags" id="tags" style="display:none">양모건조기볼,건조기볼,양모볼,드라이볼,건조기정전기,건조기필터청소,건조기사용법,빨래꿀팁,살림팁,투데이집</div>
+<button onclick="copyText('tags',this)">태그 전체 복사</button>
+<div class="chips"><button class="chip" data-tag="양모건조기볼" onclick="copyTag(this)">양모건조기볼</button><button class="chip" data-tag="건조기볼" onclick="copyTag(this)">건조기볼</button><button class="chip" data-tag="양모볼" onclick="copyTag(this)">양모볼</button><button class="chip" data-tag="드라이볼" onclick="copyTag(this)">드라이볼</button><button class="chip" data-tag="건조기정전기" onclick="copyTag(this)">건조기정전기</button><button class="chip" data-tag="건조기필터청소" onclick="copyTag(this)">건조기필터청소</button><button class="chip" data-tag="건조기사용법" onclick="copyTag(this)">건조기사용법</button><button class="chip" data-tag="빨래꿀팁" onclick="copyTag(this)">빨래꿀팁</button><button class="chip" data-tag="살림팁" onclick="copyTag(this)">살림팁</button><button class="chip" data-tag="투데이집" onclick="copyTag(this)">투데이집</button></div></div>
+
+<div class="step"><h2>본문 미리보기</h2><div id="body"><p class="ph">[사진 1: 썸네일]</p>
+<p>&quot;공 몇 개만 넣으면 빨래가 빨리 마른다&quot;는 말, 들어 보셨나요? 제품 소개에는 건조 시간이 20~30% 줄어든다는 문구가 많은데, 해외 소비자 단체의 시험 결과는 조금 달랐어요.</p>
+<p>그래서 양모 건조기볼을 사기 전에 궁금한 점을 질문별로 모았어요. 기대해도 되는 것과 아닌 것, 넣는 개수, 관리법까지 공개된 시험 자료를 바탕으로 정리해 드릴게요.</p>
+<h3>양모 건조기볼은 어떤 원리인가요?</h3>
+<p class="ph">[사진 2]</p>
+<p>양털을 단단하게 뭉친 공이에요. 건조기 안에서 빨래와 함께 구르며 옷감 사이를 벌려, 따뜻한 바람이 지나갈 틈을 만든다는 원리예요.</p>
+<p>빨래를 두드려 구김과 뻣뻣함을 덜어 준다는 설명도 있어요. 플라스틱 볼보다 가벼워서 구르는 소리가 작은 편이에요.</p>
+<h3>건조 시간이 정말 줄어드나요?</h3>
+<p>크게 기대하지 않는 편이 좋아요. 직접 비교한 시험 세 곳 중 두 곳은 줄어드는 효과를 확인하지 못했고, 한 곳은 셔츠에서만 차이가 컸어요. 시험 방법과 건조기가 서로 달라 참고용으로 보세요.</p>
+<table><tr><th>시험한 곳</th><th>건조 시간</th><th>그 밖의 결과</th></tr><tr><td>뉴질랜드 소비자 단체</td><td>3~4분 늘어남</td><td>부드러움·정전기 차이 없음</td></tr><tr><td>미국 리뷰 매체</td><td>빨라졌다 느려졌다 5분 차이</td><td>구김은 조금 줄어듦</td></tr><tr><td>영국 리뷰 매체</td><td>수건 약 5분, 셔츠 약 25분 줄어듦</td><td>수건이 부드러워졌다고 평가</td></tr></table>
+<h3>그럼 어떤 집에 맞나요?</h3>
+<p class="ph">[사진 3]</p>
+<p>건조 시간이나 전기료를 아끼려는 목적이라면 굳이 사지 않아도 돼요. 부드러움과 구김은 시험마다 결과가 달라서 &#x27;되면 좋은 정도&#x27;로 보는 것이 맞아요.</p>
+<p><span class="ph">✍️ [내 경험 한두 줄: 우리 집에서 건조기를 돌릴 때 제일 아쉬운 점은 무엇인가요? (시간/구김/정전기/먼지)]</span></p>
+<ul><li>섬유유연제나 드라이시트를 줄여 보고 싶은 집: 시도해 볼 만해요</li><li>수건이 뻣뻣해서 고민인 집: 먼저 섬유유연제 양과 빨래 양을 점검해요</li><li>정전기가 고민인 집: 너무 바싹 말리지 않는 것부터 해 보세요</li></ul>
+<h3>몇 개를, 어떻게 넣나요?</h3>
+<p class="ph">[사진 4]</p>
+<p>양모볼은 한 번에 3~6개를 권하는 제품이 많아요. 빨래가 적으면 3개부터 시작하고, 정확한 개수는 제품 안내를 따르세요.</p>
+<ul><li>1단계: 탈수가 끝난 빨래를 하나씩 털어 뭉친 곳을 풀어요</li><li>2단계: 빨래와 양모볼을 함께 넣어요</li><li>3단계: 공이 구를 공간이 남았는지 확인해요</li><li>4단계: 평소 코스로 돌리고, 끝나면 소매와 이불 커버 속에 숨은 공을 찾아요</li></ul>
+<h3>공보다 먼저 챙길 것은 뭔가요?</h3>
+<p><span class="ph">📷 [직접 찍은 사진 넣기: 우리 집 건조기 먼지 필터를 꺼내 놓은 모습 (건조기가 없다면 빨래 바구니)]</span></p>
+<p>건조가 유난히 오래 걸린다면 먼지 필터부터 보세요. 필터가 막히면 바람이 잘 통하지 않아 공을 넣어도 소용이 없어요.</p>
+<p>LG전자는 내부·외부 필터의 먼지를 없애고, 물로 씻었다면 그늘에서 완전히 말린 뒤 끼우라고 안내해요. 두꺼운 옷과 얇은 옷을 나눠 말리는 것도 돈 안 드는 방법이에요.</p>
+<h3>많이 묻는 질문</h3>
+<p><b>Q. 테니스공으로 대신해도 되나요?</b><br>A. 비슷한 역할을 한다는 의견도 있지만, 고무와 염색된 털이 열에 견디도록 만든 제품은 아니에요. 건조기 설명서에서 허용하는지 먼저 확인하세요.</p>
+<p><b>Q. 양모볼은 언제 바꾸나요?</b><br>A. 정해진 기한은 없어요. 쓰면서 털이 빠지고 작아지므로, 모양이 풀리거나 털이 옷에 많이 묻으면 바꿀 때예요.</p>
+<p><b>Q. 양모볼도 빨아야 하나요?</b><br>A. 때가 타면 가끔 씻어 주면 돼요. 방법은 제품마다 다르니 안내를 따르고, 속까지 완전히 말린 뒤 보관하세요.</p>
+<h3>고른다면 이 네 가지만 보세요</h3><ul>
+<li><b>소재 표시</b>: 양모 100%인지, 속까지 양모인지 확인하기</li>
+<li><b>개수</b>: 3개 이상 묶음인지, 우리 집 빨래 양에 맞는지 보기</li>
+<li><b>크기와 단단함</b>: 너무 작으면 옷 속에 숨기 쉬워요. 단단히 뭉쳐 있는지도 보기</li>
+<li><b>관리 방법 안내</b>: 세척 방법과 교체 시기가 적혀 있는 제품 고르기</li>
+</ul>
+<h3>건조기에 넣기 전 꼭 확인하세요</h3><ul><li>양모볼에 아로마 오일을 떨어뜨리는 방법이 알려져 있지만 권하지 않아요. 오일은 불이 붙기 쉬운 성분이라 뜨거운 건조기에서는 위험할 수 있어요.</li><li>식용유나 화장품 오일이 묻은 빨래도 건조기에 넣지 마세요. LG전자는 산화열로 불이 날 수 있다고 안내해요.</li><li>양털 알레르기가 있거나 피부가 예민한 가족이 있다면 피하는 편이 좋아요.</li><li>작은 공이나 뜯어진 양털 조각은 아이와 반려동물이 삼킬 수 있으니 손이 닿지 않는 곳에 두세요.</li></ul>
+<h3>함께 보면 좋은 글</h3><ul><li><span class="ph">[이전 글 링크: 미니건조기 추천 기준, 용량·히터식 vs 히트펌프·설치 자리 따져 고르는 법]</span></li><li><span class="ph">[이전 글 링크: 정전기 방지 스프레이 무향, 섬유유연제·드라이시트와 차이와 쓰는 법]</span></li></ul>
+<p>정리하면, 양모 건조기볼은 건조 시간을 줄여 주는 도구라기보다 부드러움과 구김에 조금 도움을 기대해 볼 수 있는 보조용품이에요. 시간이 고민이라면 필터 청소와 빨래 양 줄이기가 먼저예요.</p>
+<p>여러분 집은 건조기에 무엇을 함께 넣고 돌리시나요? 궁금한 점도 댓글로 남겨 주세요.</p>
+<p>인스타그램 @todayzip.info 에서 살림 꿀팁을 30초 영상으로도 볼 수 있어요.</p></div></div>
+</div>
+<script>
+function flash(b){b.classList.add('done');if(!b.classList.contains('chip'))b.textContent='복사됨 ✓';}
+function copyPlain(s,b){const done=()=>flash(b),old=()=>{const t=document.createElement('textarea');t.value=s;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();done();};
+ if(navigator.clipboard)navigator.clipboard.writeText(s).then(done,old);else old();}
+function copyTag(b){copyPlain(b.dataset.tag,b);}
+function copyText(id,b){copyPlain(document.getElementById(id).textContent,b);}
+function copyHtml(id,b){const r=document.createRange();r.selectNodeContents(document.getElementById(id));
+ const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy');s.removeAllRanges();flash(b);}
+</script></body></html>
